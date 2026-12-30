@@ -1,0 +1,550 @@
+{
+  "dataset": "US & Canada Official Government Fax Directory",
+  "version": "2026.12.30",
+  "license": "CC0-1.0",
+  "maintainer": "Brick It All LLC (https://ezyfax.com)",
+  "source_directory": "https://ezyfax.com/irs-fax/",
+  "count": 25,
+  "entries": [
+    {
+      "slug": "irs-form-ss-4",
+      "form": "Form SS-4 (EIN)",
+      "agency": "Internal Revenue Service (IRS)",
+      "fax_lines": "855-641-6935 (US) · 855-215-1627 (Intl)",
+      "routes": [
+        {
+          "label": "US Domestic (50 States & D.C.)",
+          "fax_number": "855-641-6935",
+          "note": "Principal business or legal residence in the 50 US states or D.C. (+1 855-641-6935)."
+        },
+        {
+          "label": "International / Outside the US",
+          "fax_number": "855-215-1627",
+          "note": "No legal residence or principal office in any US state or D.C. (+1 855-215-1627 from US carrier lines)."
+        }
+      ],
+      "signature_rule": "Screen or pen (pen for Designee)",
+      "cover_sheet_rule": "Optional",
+      "official_blank_form_url": "https://www.irs.gov/pub/irs-pdf/fss4.pdf",
+      "guide_url": "https://ezyfax.com/fax/irs-form-ss-4/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "irs-form-5472",
+      "form": "Form 5472 & 1120",
+      "agency": "Internal Revenue Service (IRS)",
+      "fax_lines": "855-887-7737 (Ogden)",
+      "routes": [
+        {
+          "label": "Foreign-Owned U.S. DE (Ogden Fax Line)",
+          "fax_number": "855-887-7737",
+          "note": "Dedicated IRS fax line for foreign-owned US disregarded entities filing Form 5472 + pro forma Form 1120 or Form 7004 (+1 855-887-7737)."
+        }
+      ],
+      "signature_rule": "Signed (attach to pro forma 1120)",
+      "cover_sheet_rule": "Optional",
+      "official_blank_form_url": "https://www.irs.gov/pub/irs-pdf/f5472.pdf",
+      "guide_url": "https://ezyfax.com/fax/irs-form-5472/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "irs-form-7004",
+      "form": "Form 7004 (Foreign DE)",
+      "agency": "Internal Revenue Service (IRS)",
+      "fax_lines": "855-887-7737 (Ogden PIN Unit)",
+      "routes": [
+        {
+          "label": "Foreign-Owned U.S. DE (Ogden PIN Unit)",
+          "fax_number": "855-887-7737",
+          "note": "Dedicated IRS fax line from Form 5472 instructions for foreign-owned US disregarded entities filing Form 7004 (+1 855-887-7737)."
+        }
+      ],
+      "signature_rule": "No signature required (code 12)",
+      "cover_sheet_rule": "Optional",
+      "official_blank_form_url": "https://www.irs.gov/pub/irs-pdf/f7004.pdf",
+      "guide_url": "https://ezyfax.com/fax/irs-form-7004/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "irs-form-2553",
+      "form": "Form 2553 (S-Corp)",
+      "agency": "Internal Revenue Service (IRS)",
+      "fax_lines": "855-887-7734 (KC) · 855-214-7520 (Ogden)",
+      "routes": [
+        {
+          "label": "Kansas City Center (Eastern States)",
+          "fax_number": "855-887-7734",
+          "note": "CT, DC, DE, GA, IL, IN, KY, MA, MD, ME, NC, NH, NJ, NY, OH, PA, RI, SC, TN, VA, VT, WI, WV."
+        },
+        {
+          "label": "Ogden Center (Western, Central & Southern States)",
+          "fax_number": "855-214-7520",
+          "note": "AK, AL, AR, AZ, CA, CO, FL, HI, IA, ID, KS, LA, MI, MN, MO, MS, MT, ND, NE, NM, NV, OK, OR, SD, TX, UT, WA, WY."
+        }
+      ],
+      "signature_rule": "Pen required (officer + all shareholders)",
+      "cover_sheet_rule": "Optional",
+      "official_blank_form_url": "https://www.irs.gov/pub/irs-pdf/f2553.pdf",
+      "guide_url": "https://ezyfax.com/fax/irs-form-2553/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "irs-form-2848",
+      "form": "Form 2848 (POA)",
+      "agency": "Internal Revenue Service (IRS)",
+      "fax_lines": "855-214-7519 (Memphis) · 855-214-7522 (Ogden) · 855-772-3156 (Intl)",
+      "routes": [
+        {
+          "label": "Memphis CAF Unit (Eastern & Southern States)",
+          "fax_number": "855-214-7519",
+          "note": "AL, AR, CT, DC, DE, FL, GA, IL, IN, KY, LA, MA, MD, ME, MI, MS, NC, NH, NJ, NY, OH, PA, RI, SC, TN, VA, VT, WV."
+        },
+        {
+          "label": "Ogden CAF Unit (Western & Upper-Midwest States)",
+          "fax_number": "855-214-7522",
+          "note": "AK, AZ, CA, CO, HI, IA, ID, KS, MN, MO, MT, ND, NE, NM, NV, OK, OR, SD, TX, UT, WA, WI, WY."
+        },
+        {
+          "label": "Philadelphia International CAF Unit",
+          "fax_number": "855-772-3156",
+          "note": "Foreign addresses, APO/FPO, Puerto Rico, USVI, Guam, American Samoa, and CNMI."
+        }
+      ],
+      "signature_rule": "Pen required (taxpayer & rep)",
+      "cover_sheet_rule": "Optional",
+      "official_blank_form_url": "https://www.irs.gov/pub/irs-pdf/f2848.pdf",
+      "guide_url": "https://ezyfax.com/fax/irs-form-2848/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "irs-form-8821",
+      "form": "Form 8821",
+      "agency": "Internal Revenue Service (IRS)",
+      "fax_lines": "855-214-7519 (Memphis) · 855-214-7522 (Ogden) · 855-772-3156 (Intl)",
+      "routes": [
+        {
+          "label": "Memphis CAF Unit",
+          "fax_number": "855-214-7519",
+          "note": "AL, AR, CT, DC, DE, FL, GA, IL, IN, KY, LA, MA, MD, ME, MI, MS, NC, NH, NJ, NY, OH, PA, RI, SC, TN, VA, VT, WV."
+        },
+        {
+          "label": "Ogden CAF Unit",
+          "fax_number": "855-214-7522",
+          "note": "AK, AZ, CA, CO, HI, IA, ID, KS, MN, MO, MT, ND, NE, NM, NV, OK, OR, SD, TX, UT, WA, WI, WY."
+        },
+        {
+          "label": "International CAF Unit",
+          "fax_number": "855-772-3156",
+          "note": "Addresses outside the 50 US states and D.C. (including territories and APO/FPO)."
+        }
+      ],
+      "signature_rule": "Pen required (taxpayer only)",
+      "cover_sheet_rule": "Optional",
+      "official_blank_form_url": "https://www.irs.gov/pub/irs-pdf/f8821.pdf",
+      "guide_url": "https://ezyfax.com/fax/irs-form-8821/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "irs-form-4506-t",
+      "form": "Form 4506-T",
+      "agency": "Internal Revenue Service (IRS)",
+      "fax_lines": "855-587-9604 (Austin) · 855-821-0094 (KC) · 855-298-1145 (Ogden)",
+      "routes": [
+        {
+          "label": "Austin, TX",
+          "fax_number": "855-587-9604",
+          "note": "Personal returns from AL, AR, AZ, FL, GA, LA, MS, NC, NM, OK, SC, TN, TX, or outside the US."
+        },
+        {
+          "label": "Kansas City, MO",
+          "fax_number": "855-821-0094",
+          "note": "Personal returns from CT, DC, DE, IA, IL, IN, KY, MA, MD, ME, MN, MO, NH, NJ, NY, PA, RI, VA, VT, WI, WV. Some business returns too, listed below."
+        },
+        {
+          "label": "Ogden, UT",
+          "fax_number": "855-298-1145",
+          "note": "Personal returns from AK, CA, CO, HI, ID, KS, MI, MT, ND, NE, NV, OH, OR, SD, UT, WA, WY. Some business returns too, listed below."
+        }
+      ],
+      "signature_rule": "Pen recommended (within 120d)",
+      "cover_sheet_rule": "Optional",
+      "official_blank_form_url": "https://www.irs.gov/pub/irs-pdf/f4506t.pdf",
+      "guide_url": "https://ezyfax.com/fax/irs-form-4506-t/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "irs-form-8962",
+      "form": "Form 8962 (12C)",
+      "agency": "Internal Revenue Service (IRS)",
+      "fax_lines": "Printed on your Letter 12C",
+      "routes": [],
+      "signature_rule": "Attach Form 1095-A (signed letter if needed)",
+      "cover_sheet_rule": "Optional (no SSN)",
+      "official_blank_form_url": "https://www.irs.gov/pub/irs-pdf/f8962.pdf",
+      "guide_url": "https://ezyfax.com/fax/irs-form-8962/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "irs-cp2000-audit-notice",
+      "form": "Notice CP2000",
+      "agency": "Internal Revenue Service (IRS)",
+      "fax_lines": "7 IRS offices (877-477-xxxx on notice)",
+      "routes": [
+        {
+          "label": "Andover, MA",
+          "fax_number": "877-477-9485",
+          "note": "Notices with Andover at the top left."
+        },
+        {
+          "label": "Atlanta, GA",
+          "fax_number": "877-477-0967",
+          "note": "Notices with Atlanta at the top left."
+        },
+        {
+          "label": "Austin, TX",
+          "fax_number": "877-477-0583",
+          "note": "Notices with Austin at the top left."
+        },
+        {
+          "label": "Fresno, CA",
+          "fax_number": "877-477-0962",
+          "note": "Notices with Fresno at the top left."
+        },
+        {
+          "label": "Holtsville, NY",
+          "fax_number": "877-477-9599",
+          "note": "Notices with Holtsville at the top left."
+        },
+        {
+          "label": "Ogden, UT",
+          "fax_number": "877-477-9640",
+          "note": "Notices with Ogden at the top left."
+        },
+        {
+          "label": "Philadelphia, PA",
+          "fax_number": "877-477-9602",
+          "note": "Notices with Philadelphia at the top left."
+        }
+      ],
+      "signature_rule": "Pen recommended (both if joint)",
+      "cover_sheet_rule": "Optional (no SSN)",
+      "official_blank_form_url": "",
+      "guide_url": "https://ezyfax.com/fax/irs-cp2000-audit-notice/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "irs-form-ss-8",
+      "form": "Form SS-8",
+      "agency": "Internal Revenue Service (IRS)",
+      "fax_lines": "855-242-4481 (all states)",
+      "routes": [
+        {
+          "label": "Form SS-8, every state",
+          "fax_number": "855-242-4481",
+          "note": "For workers and businesses. Send the signed form and everything you're attaching."
+        }
+      ],
+      "signature_rule": "Pen or screen (no stamp)",
+      "cover_sheet_rule": "Optional",
+      "official_blank_form_url": "https://www.irs.gov/pub/irs-pdf/fss8.pdf",
+      "guide_url": "https://ezyfax.com/fax/irs-form-ss-8/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "irs-form-3115",
+      "form": "Form 3115",
+      "agency": "Internal Revenue Service (IRS)",
+      "fax_lines": "844-249-8134 (Auto) · 877-773-4950 (Non-auto)",
+      "routes": [
+        {
+          "label": "Automatic change",
+          "fax_number": "844-249-8134",
+          "note": "For the signed copy. The original goes with your tax return."
+        },
+        {
+          "label": "Not automatic",
+          "fax_number": "877-773-4950",
+          "note": "The IRS National Office, for changes it has to approve first. It charges a fee for these."
+        }
+      ],
+      "signature_rule": "Pen recommended (signed copy)",
+      "cover_sheet_rule": "Optional",
+      "official_blank_form_url": "https://www.irs.gov/pub/irs-pdf/f3115.pdf",
+      "guide_url": "https://ezyfax.com/fax/irs-form-3115/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "irs-form-8918",
+      "form": "Form 8918",
+      "agency": "Internal Revenue Service (IRS)",
+      "fax_lines": "844-253-5607 (OTSA)",
+      "routes": [
+        {
+          "label": "IRS Office of Tax Shelter Analysis",
+          "fax_number": "844-253-5607",
+          "note": "Only for Form 8918 and its attachments. The IRS won't process anything else sent here."
+        }
+      ],
+      "signature_rule": "Typed PDF + signed (Acrobat)",
+      "cover_sheet_rule": "Required (no SSN/EIN)",
+      "official_blank_form_url": "https://www.irs.gov/pub/irs-pdf/f8918.pdf",
+      "guide_url": "https://ezyfax.com/fax/irs-form-8918/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "irs-form-8802",
+      "form": "Form 8802 (6166)",
+      "agency": "Internal Revenue Service (IRS)",
+      "fax_lines": "877-824-9110 (US) · 304-707-9792 (Direct)",
+      "routes": [
+        {
+          "label": "Within the United States (Toll-Free)",
+          "fax_number": "877-824-9110",
+          "note": "Toll-free IRS line for Form 8802 applications paid electronically via Pay.gov."
+        },
+        {
+          "label": "Inside or Outside the US (Direct Line)",
+          "fax_number": "304-707-9792",
+          "note": "Direct IRS residency certification line (not toll-free, accepts domestic and overseas filings)."
+        }
+      ],
+      "signature_rule": "Signed (pay Pay.gov fee first)",
+      "cover_sheet_rule": "Required (page count)",
+      "official_blank_form_url": "https://www.irs.gov/pub/irs-pdf/f8802.pdf",
+      "guide_url": "https://ezyfax.com/fax/irs-form-8802/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "irs-form-911",
+      "form": "Form 911 (TAS)",
+      "agency": "Internal Revenue Service (IRS)",
+      "fax_lines": "855-828-2723 (US) · 304-707-9793 (Intl)",
+      "routes": [
+        {
+          "label": "US Domestic (Central TAS Intake)",
+          "fax_number": "855-828-2723",
+          "note": "Toll-free Taxpayer Advocate Service fax line printed on Form 911 (Rev. 6-2026)."
+        },
+        {
+          "label": "Sending from Overseas",
+          "fax_number": "304-707-9793",
+          "note": "International Taxpayer Advocate Service intake fax line (not toll-free for US callers)."
+        }
+      ],
+      "signature_rule": "Signed (both if joint)",
+      "cover_sheet_rule": "Optional",
+      "official_blank_form_url": "https://www.irs.gov/pub/irs-pdf/f911.pdf",
+      "guide_url": "https://ezyfax.com/fax/irs-form-911/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "irs-form-8857",
+      "form": "Form 8857",
+      "agency": "Internal Revenue Service (IRS)",
+      "fax_lines": "855-233-8558 (all states)",
+      "routes": [
+        {
+          "label": "Form 8857, every state",
+          "fax_number": "855-233-8558",
+          "note": "Dedicated IRS Innocent Spouse Relief fax line for Form 8857 and supporting attachments."
+        }
+      ],
+      "signature_rule": "Taxpayer must sign & date",
+      "cover_sheet_rule": "Optional",
+      "official_blank_form_url": "https://www.irs.gov/pub/irs-pdf/f8857.pdf",
+      "guide_url": "https://ezyfax.com/fax/irs-form-8857/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "irs-form-8655",
+      "form": "Form 8655",
+      "agency": "Internal Revenue Service (IRS)",
+      "fax_lines": "855-214-7523 (Ogden RAF, max 25)",
+      "routes": [
+        {
+          "label": "IRS RAF Team · Ogden (All States)",
+          "fax_number": "855-214-7523",
+          "note": "Single nationwide IRS fax line for Form 8655. Send no more than 25 forms per transmission."
+        }
+      ],
+      "signature_rule": "Pen or Pub. 1474 e-signature",
+      "cover_sheet_rule": "Optional",
+      "official_blank_form_url": "https://www.irs.gov/pub/irs-pdf/f8655.pdf",
+      "guide_url": "https://ezyfax.com/fax/irs-form-8655/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "irs-form-14039",
+      "form": "Form 14039 / 14039-B",
+      "agency": "Internal Revenue Service (IRS)",
+      "fax_lines": "855-807-5720 (unless notice gives line)",
+      "routes": [
+        {
+          "label": "No Notice Fax Listed / Business Form 14039-B",
+          "fax_number": "855-807-5720",
+          "note": "Toll-free IRS line when no IRS notice gives another fax number. Always include a cover sheet marked Confidential."
+        }
+      ],
+      "signature_rule": "Signed (mail if e-file reject)",
+      "cover_sheet_rule": "Required (Confidential)",
+      "official_blank_form_url": "https://www.irs.gov/pub/irs-pdf/f14039.pdf",
+      "guide_url": "https://ezyfax.com/fax/irs-form-14039/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "irs-form-8832-notice",
+      "form": "Form 8832",
+      "agency": "Internal Revenue Service (IRS)",
+      "fax_lines": "Mail only (KC or Ogden — no fax)",
+      "routes": [],
+      "signature_rule": "Signed by owners or officer",
+      "cover_sheet_rule": "N/A (certified mail)",
+      "official_blank_form_url": "",
+      "guide_url": "https://ezyfax.com/fax/irs-form-8832-notice/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "va-disability-claim",
+      "form": "VA Form 21-526EZ",
+      "agency": "U.S. Department of Veterans Affairs (VA)",
+      "fax_lines": "844-531-7818 (US) · 248-524-4260 (Intl)",
+      "routes": [
+        {
+          "label": "Inside the United States (Toll-Free)",
+          "fax_number": "844-531-7818",
+          "note": "VA Claims Intake Center. Works from anywhere here, because EzyFax sends from a US line."
+        },
+        {
+          "label": "Outside the United States",
+          "fax_number": "248-524-4260",
+          "note": "VA Claims Intake Center. The number VA lists for people faxing from abroad."
+        }
+      ],
+      "signature_rule": "Pen recommended",
+      "cover_sheet_rule": "Optional (no SSN)",
+      "official_blank_form_url": "https://www.va.gov/find-forms/about-form-21-526ez/",
+      "guide_url": "https://ezyfax.com/fax/va-disability-claim/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "dd-214-sf-180-military-records",
+      "form": "SF-180 (DD-214)",
+      "agency": "National Personnel Records Center (NARA)",
+      "fax_lines": "314-801-9195 (Std) · 314-801-0764 (Urgent)",
+      "routes": [
+        {
+          "label": "SF-180 requests",
+          "fax_number": "314-801-9195",
+          "note": "The National Personnel Records Center in St. Louis. Check the dates for your branch below."
+        },
+        {
+          "label": "Emergencies",
+          "fax_number": "314-801-0764",
+          "note": "For a funeral, surgery, or something as urgent. Say what it is in the \"Purpose\" part of the form."
+        }
+      ],
+      "signature_rule": "Signed within 1 year",
+      "cover_sheet_rule": "Optional",
+      "official_blank_form_url": "https://www.gsa.gov/reference/forms/request-pertaining-to-military-records",
+      "guide_url": "https://ezyfax.com/fax/dd-214-sf-180-military-records/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "pslf-student-loan-form",
+      "form": "PSLF Form",
+      "agency": "U.S. Department of Education (Federal Student Aid)",
+      "fax_lines": "540-212-2415 (pages 1–4 only)",
+      "routes": [
+        {
+          "label": "PSLF and TEPSLF forms",
+          "fax_number": "540-212-2415",
+          "note": "U.S. Department of Education. Printed in Section 8 of the PSLF form, the same for every borrower."
+        }
+      ],
+      "signature_rule": "Pen or drawn (never typed)",
+      "cover_sheet_rule": "Optional",
+      "official_blank_form_url": "https://studentaid.gov/sites/default/files/public-service-application-for-forgiveness.pdf",
+      "guide_url": "https://ezyfax.com/fax/pslf-student-loan-form/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "cms-40b-medicare",
+      "form": "CMS-40B & L564",
+      "agency": "Social Security Administration (SSA) / CMS",
+      "fax_lines": "Local SSA office (SSA.gov/locator)",
+      "routes": [],
+      "signature_rule": "Signed Sec. 3 + employer L564",
+      "cover_sheet_rule": "Optional (no SSN)",
+      "official_blank_form_url": "https://www.cms.gov/medicare/cms-forms/cms-forms/downloads/cms40b-e.pdf",
+      "guide_url": "https://ezyfax.com/fax/cms-40b-medicare/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "ssa-44-medicare-irmaa",
+      "form": "Form SSA-44 (IRMAA)",
+      "agency": "Social Security Administration (SSA) / CMS",
+      "fax_lines": "Local SSA office (SSA.gov/locator)",
+      "routes": [],
+      "signature_rule": "Signed Step 5 (each spouse)",
+      "cover_sheet_rule": "Optional (no SSN)",
+      "official_blank_form_url": "https://www.ssa.gov/forms/ssa-44.pdf",
+      "guide_url": "https://ezyfax.com/fax/ssa-44-medicare-irmaa/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "fmla-medical-leave-form",
+      "form": "FMLA (WH-380-E / F)",
+      "agency": "U.S. Department of Labor (Employer HR)",
+      "fax_lines": "Employer HR or leave administrator",
+      "routes": [],
+      "signature_rule": "Health care provider signs & dates",
+      "cover_sheet_rule": "Optional (Medical cover)",
+      "official_blank_form_url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/WH-380-E.pdf",
+      "guide_url": "https://ezyfax.com/fax/fmla-medical-leave-form/",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "cra-fax-numbers",
+      "form": "CRA Tax Centres (Canada)",
+      "agency": "Canada Revenue Agency (CRA)",
+      "fax_lines": "204-984-5164 (Winnipeg) · 855-276-1529 (Sudbury) · 418-548-0846 (Jonquière) · 833-329-1160 / 833-329-1161",
+      "routes": [
+        {
+          "label": "Winnipeg Tax Centre",
+          "fax_number": "204-984-5164",
+          "note": "Non-residents in the US, UK, France, Netherlands, or Denmark; plus AB, BC, MB, SK, NT, NU, YT, and parts of Ontario (Ottawa, Hamilton, London, Kitchener-Waterloo, Windsor, Kingston, Thunder Bay)."
+        },
+        {
+          "label": "Sudbury Tax Centre (Toll-Free)",
+          "fax_number": "855-276-1529",
+          "note": "Toll-free line for non-residents outside US/UK/France/Netherlands/Denmark; plus NB, NL, NS, PE, QC, and Ontario (Toronto, Barrie, Sudbury)."
+        },
+        {
+          "label": "Sudbury Tax Centre (Direct)",
+          "fax_number": "705-671-3994",
+          "note": "Direct Ontario fax line for the Sudbury Tax Centre (+1 705-671-3994)."
+        },
+        {
+          "label": "Jonquière Tax Centre",
+          "fax_number": "418-548-0846",
+          "note": "CRA correspondence for the Jonquière Tax Centre (Quebec regions outside Montréal, Outaouais, and Sherbrooke)."
+        },
+        {
+          "label": "International Waivers (Reg 102 / 105)",
+          "fax_number": "833-329-1160",
+          "note": "CRA International Waivers Centre of Expertise (Reg 102/105 waivers, film/TV waivers, and non-resident employer certification from CA/US lines)."
+        },
+        {
+          "label": "Section 116 Property Dispositions",
+          "fax_number": "833-329-1161",
+          "note": "CRA Section 116 Centre of Expertise for non-resident dispositions of taxable Canadian property (from CA/US lines)."
+        }
+      ],
+      "signature_rule": "Signed per CRA form rules",
+      "cover_sheet_rule": "Optional (no SIN/BN)",
+      "official_blank_form_url": "",
+      "guide_url": "https://ezyfax.com/fax/cra-fax-numbers/",
+      "last_verified": "2026-12-30"
+    }
+  ]
+}

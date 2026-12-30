@@ -1,0 +1,168 @@
+{
+  "dataset": "2027 Online Fax Pricing & Auto-Renewal Index (US & Canada +1)",
+  "version": "2026.12.30",
+  "license": "CC0-1.0",
+  "maintainer": "Brick It All LLC (https://ezyfax.com)",
+  "source_page": "https://ezyfax.com/fax/online-fax-pricing-index/",
+  "pay_per_fax": [
+    {
+      "service": "EzyFax",
+      "price_1_page": "$3.49 flat",
+      "price_5_pages": "$3.49 flat",
+      "price_20_pages": "$3.49 flat",
+      "checked_date": "2026-12-30"
+    },
+    {
+      "service": "1Fax",
+      "price_1_page": "Free (1p, max 10/email)",
+      "price_5_pages": "$2.50",
+      "price_20_pages": "$10.00",
+      "checked_date": "2026-12-30"
+    },
+    {
+      "service": "FaxZero",
+      "price_1_page": "Free (to 3p w/ ads)",
+      "price_5_pages": "$3.29",
+      "price_20_pages": "$3.29 (to 25p)",
+      "checked_date": "2026-12-24"
+    },
+    {
+      "service": "GotFreeFax",
+      "price_1_page": "Free (to 3p)",
+      "price_5_pages": "$1.75",
+      "price_20_pages": "$3.75",
+      "checked_date": "2026-12-24"
+    },
+    {
+      "service": "PerPageFax",
+      "price_1_page": "$0.50",
+      "price_5_pages": "$2.50",
+      "price_20_pages": "$10.00",
+      "checked_date": "2026-12-24"
+    },
+    {
+      "service": "PayPerFax",
+      "price_1_page": "$2.50 (to 2p + cover)",
+      "price_5_pages": "$4.75",
+      "price_20_pages": "$16.00",
+      "checked_date": "2026-12-30"
+    },
+    {
+      "service": "WiseFax",
+      "price_1_page": "$1.00 (1 token)",
+      "price_5_pages": "$4.75 (5 tokens)",
+      "price_20_pages": "$17.95 (20 tokens)",
+      "checked_date": "2026-12-30"
+    },
+    {
+      "service": "Faxaroo",
+      "price_1_page": "$2.00",
+      "price_5_pages": "$6.00",
+      "price_20_pages": "$21.00",
+      "checked_date": "2026-12-24"
+    },
+    {
+      "service": "FaxZen",
+      "price_1_page": "$10.00",
+      "price_5_pages": "$10.00",
+      "price_20_pages": "$10.00",
+      "checked_date": "2026-12-24"
+    }
+  ],
+  "one_year_auto_renewal": [
+    {
+      "service": "EzyFax single fax",
+      "upfront": "$3.49",
+      "renews_at": "Nothing renews",
+      "one_year_cost": "$3.49",
+      "checked_date": "2026-12-30"
+    },
+    {
+      "service": "EzyFax 48-hour pass",
+      "upfront": "$6.99 (100p)",
+      "renews_at": "Ends after 48h",
+      "one_year_cost": "$6.99",
+      "checked_date": "2026-12-30"
+    },
+    {
+      "service": "EzyFax + 14d return #",
+      "upfront": "$13.48 (fax + #)",
+      "renews_at": "Closes after 14d",
+      "one_year_cost": "$13.48",
+      "checked_date": "2026-12-30"
+    },
+    {
+      "service": "EzyFax Office Pack",
+      "upfront": "$14.99 (150p)",
+      "renews_at": "Never expires",
+      "one_year_cost": "$14.99",
+      "checked_date": "2026-12-30"
+    },
+    {
+      "service": "WiseFax fax number",
+      "upfront": "$4.25 (week 1)",
+      "renews_at": "$4.25/wk or $8/mo",
+      "one_year_cost": "$96.00–$221.00",
+      "checked_date": "2026-12-30"
+    },
+    {
+      "service": "Faxly",
+      "upfront": "$1.99 (48h trial)",
+      "renews_at": "$39.99 / 4 weeks",
+      "one_year_cost": "$521.86",
+      "checked_date": "2026-12-24"
+    },
+    {
+      "service": "MyFax Home Office",
+      "upfront": "$5.00 (month 1)",
+      "renews_at": "$12.00 / month",
+      "one_year_cost": "$137.00",
+      "checked_date": "2026-12-24"
+    },
+    {
+      "service": "Fax.Plus Basic",
+      "upfront": "$83.99 / year",
+      "renews_at": "$83.99 / year",
+      "one_year_cost": "$83.99",
+      "checked_date": "2026-12-24"
+    }
+  ],
+  "policies_and_features": [
+    {
+      "service": "EzyFax",
+      "busy_line_policy": "$0 (hold released)",
+      "return_fax_number": "14-day US # (+$9.99 once)",
+      "browser_pdf_tools": "Sign, redact, B&W, unlock PDF, SS-4"
+    },
+    {
+      "service": "1Fax",
+      "busy_line_policy": "$0 (pay on delivery)",
+      "return_fax_number": "Send-only",
+      "browser_pdf_tools": "None (upload ready file)"
+    },
+    {
+      "service": "FaxZero",
+      "busy_line_policy": "Retried / refunded",
+      "return_fax_number": "Send-only",
+      "browser_pdf_tools": "None (ads on free cover)"
+    },
+    {
+      "service": "PayPerFax",
+      "busy_line_policy": "$0 if failed",
+      "return_fax_number": "Send-only",
+      "browser_pdf_tools": "None (upload ready file)"
+    },
+    {
+      "service": "WiseFax",
+      "busy_line_policy": "Token billing",
+      "return_fax_number": "Auto-renewing ($4.25/wk+)",
+      "browser_pdf_tools": "Basic document upload"
+    },
+    {
+      "service": "Faxaroo",
+      "busy_line_policy": "Keeps payment fee",
+      "return_fax_number": "Send-only",
+      "browser_pdf_tools": "None (international support)"
+    }
+  ]
+}
