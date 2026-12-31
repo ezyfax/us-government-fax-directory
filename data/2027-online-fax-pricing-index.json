@@ -86,8 +86,8 @@
     },
     {
       "service": "EzyFax 14-day US fax #",
-      "upfront": "$9.99 (receive only)",
-      "renews_at": "Closes after 14d",
+      "upfront": "$9.99 (100p, receive only)",
+      "renews_at": "Closes day 14 (opt-in $9.99/mo, 200p)",
       "one_year_cost": "$9.99",
       "checked_date": "2026-12-31"
     },
@@ -125,6 +125,13 @@
       "renews_at": "$12.00 / month",
       "one_year_cost": "$137.00",
       "checked_date": "2026-12-24"
+    },
+    {
+      "service": "GotFreeFax private #",
+      "upfront": "$7.95 / mo ($79/yr, 200p)",
+      "renews_at": "$7.95/mo or $79/yr",
+      "one_year_cost": "$79.00–$95.40",
+      "checked_date": "2026-12-31"
     },
     {
       "service": "Fax.Plus Basic",

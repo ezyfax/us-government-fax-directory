@@ -4,7 +4,7 @@
   "license": "CC0-1.0",
   "maintainer": "Brick It All LLC (https://ezyfax.com)",
   "source_directory": "https://ezyfax.com/irs-fax/",
-  "count": 27,
+  "count": 28,
   "entries": [
     {
       "slug": "irs-form-ss-4",
@@ -401,6 +401,18 @@
       "cover_sheet_rule": "Optional (no SSN)",
       "official_blank_form_url": "https://www.irs.gov/pub/irs-pdf/f433f.pdf",
       "guide_url": "https://ezyfax.com/fax/irs-form-433-f/",
+      "last_verified": "2026-12-31"
+    },
+    {
+      "slug": "irs-form-w-9",
+      "form": "Form W-9 (TIN Request)",
+      "agency": "Internal Revenue Service (IRS — send to requester only)",
+      "fax_lines": "Requester / payer only (never IRS)",
+      "routes": [],
+      "signature_rule": "Signed Part II (page 1 only)",
+      "cover_sheet_rule": "Optional (no SSN/EIN)",
+      "official_blank_form_url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+      "guide_url": "https://ezyfax.com/fax/irs-form-w-9/",
       "last_verified": "2026-12-31"
     },
     {
