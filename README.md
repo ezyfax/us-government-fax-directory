@@ -2,7 +2,7 @@
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](./LICENSE)
 
-Open, machine-readable reference dataset of **28 official US & Canadian (+1) government fax destinations** (IRS, CRA, VA, SSA/Medicare/DDS, National Personnel Records Center, Federal Student Aid, FMLA) alongside a verified **2027 Online Fax Pricing & Auto-Renewal Index** across 14 US/Canada fax services and **8 free no-login browser fax tools**.
+Open, machine-readable reference dataset of **28 official US & Canadian (+1) government fax destinations** (IRS, CRA, VA, SSA/Medicare/DDS, National Personnel Records Center, Federal Student Aid, FMLA) alongside a verified **2027 Online Fax Pricing & Auto-Renewal Index** across 17 US/Canada fax services and **8 free no-login browser fax tools**.
 
 Maintained by [Brick It All LLC](https://ezyfax.com/about/) · Live directory: [ezyfax.com/irs-fax/](https://ezyfax.com/irs-fax/) · Free tools: [ezyfax.com/tools/](https://ezyfax.com/tools/) · Live pricing benchmark: [ezyfax.com/fax/online-fax-pricing-index/](https://ezyfax.com/fax/online-fax-pricing-index/)
 
@@ -93,14 +93,17 @@ Every price below was checked directly on each provider's published pricing page
 | EzyFax 14-day US fax # | $9.99 (100p, receive only) | Closes day 14 (opt-in $9.99/mo, 200p) | **$9.99** | 2026-12-31 |
 | EzyFax + 14d return # | $13.48 (fax + #) | Closes after 14d | **$13.48** | 2026-12-30 |
 | EzyFax Office Pack | $14.99 (150p) | Never expires | **$14.99** | 2026-12-30 |
-| WiseFax fax number | $4.25 (week 1) | $4.25/wk or $8/mo | **$96.00–$221.00** | 2026-12-30 |
-| Faxly | $1.99 (48h trial) | $39.99 / 4 weeks | **$521.86** | 2026-12-24 |
-| MyFax Home Office | $5.00 (month 1) | $12.00 / month | **$137.00** | 2026-12-24 |
 | GotFreeFax private # | $7.95 / mo ($79/yr, 200p) | $7.95/mo or $79/yr | **$79.00–$95.40** | 2026-12-31 |
 | Fax.Plus Basic | $83.99 / year | $83.99 / year | **$83.99** | 2026-12-24 |
 | Dropbox Fax Home Office | $9.99 / mo ($7.49 mo 1) | $9.99/mo or $99.99/yr | **$99.99–$119.88** | 2026-12-31 |
+| MetroFax Essential (550p) | $11.95 / mo ($9.96 yr) | $11.95/mo or $119.50/yr | **$119.50–$143.40** | 2026-12-31 |
+| SRFax Healthcare Lite (HIPAA) | $12.60 / mo ($128.40/yr) | $12.60/mo or $128.40/yr | **$128.40–$151.20** | 2026-12-31 |
+| MyFax Home Office | $5.00 (month 1) | $12.00 / month | **$137.00** | 2026-12-30 |
 | iFax Basic (send only) | $14.99 / mo ($12.49 yr) | $14.99/mo or $149.99/yr | **$149.99–$179.88** | 2026-12-31 |
+| eFax Plus (170p/mo) | $18.99 / mo ($15.83 yr) | $18.99 / month | **$189.96–$227.88** | 2026-12-30 |
 | iFax Plus (1 # + HIPAA) | $29.99 / mo ($24.99 yr) | $29.99/mo or $299.99/yr | **$299.99–$359.88** | 2026-12-31 |
+| WiseFax fax number | $4.25 (week 1) | $4.25/wk or $8/mo | **$96.00–$221.00** | 2026-12-30 |
+| Faxly | $1.99 (48h trial) | $39.99 / 4 weeks | **$521.86** | 2026-12-24 |
 
 ### Busy-Line Policies, Return Fax Numbers & Browser PDF Tools
 
@@ -144,7 +147,7 @@ Eight free utilities at [ezyfax.com/tools/](https://ezyfax.com/tools/) (zero sig
 | Tool | URL | What It Does |
 |---|---|---|
 | **Free Fax Cover Sheet** | [ezyfax.com/tools/fax-cover-sheet/](https://ezyfax.com/tools/fax-cover-sheet/) | Fill in Standard, IRS, Medical, or Legal cover sheets and download a clean PDF or blank printable |
-| **2027 Fax Cost & Auto-Renewal Calculator** | [ezyfax.com/tools/fax-cost-calculator/](https://ezyfax.com/tools/fax-cost-calculator/) | Compare 12 US & Canada fax services by page count, faxes per year, and 1-year auto-renewal traps |
+| **2027 Fax Cost & Auto-Renewal Calculator** | [ezyfax.com/tools/fax-cost-calculator/](https://ezyfax.com/tools/fax-cost-calculator/) | Compare 17 US & Canada fax services by page count, faxes per year, and 1-year auto-renewal traps |
 | **IRS & Government Fax Number Lookup** | [ezyfax.com/tools/irs-fax-lookup/](https://ezyfax.com/tools/irs-fax-lookup/) | Interactive routing, state splits, wet-ink signature rules, and blank `.gov` forms for 28 filings |
 | **US & Canada (+1) Fax Number Checker** | [ezyfax.com/tools/fax-number-checker/](https://ezyfax.com/tools/fax-number-checker/) | Validate any `+1` NANP fax number, flag blocked Caribbean/900 prefixes, and verify official agency lines |
 | **Fax B&W Legibility Checker** | [ezyfax.com/tools/fax-bw-preview/](https://ezyfax.com/tools/fax-bw-preview/) | Preview exact 1-bit adaptive threshold & dithering output strictly inside your browser and save a B&W PDF |
