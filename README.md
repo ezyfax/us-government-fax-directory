@@ -24,7 +24,7 @@ Maintained by [Brick It All LLC](https://ezyfax.com/about/) · Live interactive 
 
 ## 1. Verified US & Canada Government Fax Directory (25 Forms)
 
-*Last verified: December 30, 2026.*
+*Last verified: December 31, 2026.*
 
 | Form (Official Blank PDF) | Agency | Official Fax Line(s) | Signature Requirement | Cover Sheet | Step-by-Step Guide |
 |---|---|---|---|---|---|
@@ -111,6 +111,21 @@ Every price below was checked directly on each provider's published pricing page
 - **International faxing outside US & Canada (+1):** **WiseFax**, **PayPerFax**, **Faxaroo**, **PerPageFax**, or **FaxZen**. EzyFax covers the US and Canada (+1) only.
 - **7–20 pages, signed/redacted packets, password-locked PDFs, or a non-renewing 14-day EIN return fax number:** [EzyFax](https://ezyfax.com/) ($3.49 flat for 1–20 pages, $0 if the line stays busy after 5 tries, optional +$9.99 14-day US return fax number that closes automatically with zero subscription).
 - **High-volume offices sending dozens of faxes monthly:** A standard monthly or annual plan such as **Fax.Plus** or **MyFax** makes more economic sense than pay-per-fax.
+
+---
+
+## 3. Step-by-Step Video Guides
+
+Short 60fps screen walkthroughs for common high-stakes fax workflows on [`@ezyfax-com`](https://www.youtube.com/@ezyfax-com):
+
+| Workflow | Video | Guide |
+|---|---|---|
+| Foreign-owned US LLC EIN (`Form SS-4` + 14-day US return fax number) | [Watch (0:50)](https://youtu.be/wlqhxgKiREc) | [ezyfax.com/fax/ein-for-foreign-owned-llc/](https://ezyfax.com/fax/ein-for-foreign-owned-llc/) |
+| IRS `Form 5472` & Pro Forma `1120` to Ogden `855-887-7737` | [Watch (0:50)](https://youtu.be/mEGc2iik24A) | [ezyfax.com/fax/irs-form-5472/](https://ezyfax.com/fax/irs-form-5472/) |
+| IRS `Form 2553` S-Corp election (Kansas City / Ogden state lookup) | [Watch (0:50)](https://youtu.be/xKtIvXcSZzw) | [ezyfax.com/fax/irs-form-2553/](https://ezyfax.com/fax/irs-form-2553/) |
+| Medicare Part B `CMS-40B` & `CMS-L564` to local Social Security office | [Watch (0:54)](https://youtu.be/vxA7XcA2gt0) | [ezyfax.com/fax/cms-40b-medicare/](https://ezyfax.com/fax/cms-40b-medicare/) |
+| Fax a password-protected PDF (browser-local unlock + permanent redaction) | [Watch (0:45)](https://youtu.be/tpxwTqWq1IM) | [ezyfax.com/fax/fax-password-protected-pdf/](https://ezyfax.com/fax/fax-password-protected-pdf/) |
+| Send a fax from iPhone Safari with Apple Pay (no app, no subscription) | [Watch (0:47)](https://youtu.be/YiVrv4CuoUw) | [ezyfax.com/fax/fax-from-iphone/](https://ezyfax.com/fax/fax-from-iphone/) |
 
 ---
 
