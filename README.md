@@ -2,7 +2,7 @@
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](./LICENSE)
 
-Open, machine-readable reference dataset of **28 official US & Canadian (+1) government fax destinations** (IRS, CRA, VA, SSA/Medicare/DDS, National Personnel Records Center, Federal Student Aid, FMLA) alongside a verified **2027 Online Fax Pricing & Auto-Renewal Index** across 17 US/Canada fax services and **8 free no-login browser fax tools**.
+Open, machine-readable reference dataset of **28 official US & Canadian (+1) government fax destinations** (IRS, CRA, VA, SSA/Medicare/DDS, National Personnel Records Center, Federal Student Aid, FMLA) alongside a verified **2027 Online Fax Pricing & Auto-Renewal Index** across 17 US/Canada fax services and **10 free no-login browser fax & PDF tools**.
 
 Maintained by [Brick It All LLC](https://ezyfax.com/about/) · Live directory: [ezyfax.com/irs-fax/](https://ezyfax.com/irs-fax/) · Free tools: [ezyfax.com/tools/](https://ezyfax.com/tools/) · Live pricing benchmark: [ezyfax.com/fax/online-fax-pricing-index/](https://ezyfax.com/fax/online-fax-pricing-index/)
 
@@ -140,9 +140,9 @@ Short 60fps screen walkthroughs for common high-stakes fax workflows on [`@ezyfa
 
 ---
 
-## 4. Free No-Login Browser Fax Tools
+## 4. Free No-Login Browser Fax & PDF Tools
 
-Eight free utilities at [ezyfax.com/tools/](https://ezyfax.com/tools/) (zero signup, zero watermarks, local browser file processing):
+Ten free utilities at [ezyfax.com/tools/](https://ezyfax.com/tools/) (zero signup, zero watermarks, local browser file processing):
 
 | Tool | URL | What It Does |
 |---|---|---|
@@ -154,6 +154,8 @@ Eight free utilities at [ezyfax.com/tools/](https://ezyfax.com/tools/) (zero sig
 | **Local Browser PDF Password Unlocker** | [ezyfax.com/tools/unlock-pdf/](https://ezyfax.com/tools/unlock-pdf/) | Remove known open passwords and print restrictions from bank or tax PDFs strictly in browser memory (zero upload) |
 | **Free Fax Letter Generator** | [ezyfax.com/tools/fax-letter-generator/](https://ezyfax.com/tools/fax-letter-generator/) | Write, sign, and download free HIPAA medical records (45 CFR 164.524), CFPB cancellation, or custom letter PDFs locally |
 | **Multi-PDF Fax Page Counter** | [ezyfax.com/tools/pdf-page-counter/](https://ezyfax.com/tools/pdf-page-counter/) | Count total pages across multiple PDFs and scans locally, detect skippable IRS instruction sheets, and estimate exact fax cost |
+| **Permanent Local PDF Redactor** | [ezyfax.com/tools/redact-pdf/](https://ezyfax.com/tools/redact-pdf/) | Permanently black out SSNs, bank account numbers, and sensitive text into flattened pixels inside your browser (zero upload, zero recoverable text layer) |
+| **Local PDF Merger & Page Remover** | [ezyfax.com/tools/merge-pdf/](https://ezyfax.com/tools/merge-pdf/) | Combine multiple PDFs and scans, reorder or rotate pages, and strip IRS instruction sheets strictly in browser memory (lossless vector merge) |
 
 ---
 
