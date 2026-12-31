@@ -2,7 +2,7 @@
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](./LICENSE)
 
-Open, machine-readable reference dataset of **27 official US & Canadian (+1) government fax destinations** (IRS, CRA, VA, SSA/Medicare/DDS, National Personnel Records Center, Federal Student Aid, FMLA) alongside a verified **2027 Online Fax Pricing & Auto-Renewal Index** across 14 US/Canada fax services and **7 free no-login browser fax tools**.
+Open, machine-readable reference dataset of **28 official US & Canadian (+1) government fax destinations** (IRS, CRA, VA, SSA/Medicare/DDS, National Personnel Records Center, Federal Student Aid, FMLA) alongside a verified **2027 Online Fax Pricing & Auto-Renewal Index** across 14 US/Canada fax services and **8 free no-login browser fax tools**.
 
 Maintained by [Brick It All LLC](https://ezyfax.com/about/) · Live directory: [ezyfax.com/irs-fax/](https://ezyfax.com/irs-fax/) · Free tools: [ezyfax.com/tools/](https://ezyfax.com/tools/) · Live pricing benchmark: [ezyfax.com/fax/online-fax-pricing-index/](https://ezyfax.com/fax/online-fax-pricing-index/)
 
@@ -14,7 +14,7 @@ Maintained by [Brick It All LLC](https://ezyfax.com/about/) · Live directory: [
 
 | File | Format | Contents |
 |---|---|---|
-| [`data/us-canada-government-fax-directory.csv`](./data/us-canada-government-fax-directory.csv) | CSV | Flat table of all 27 verified US & Canadian government forms, official fax lines, signature rules, cover-sheet rules, and `.gov` blank PDF links |
+| [`data/us-canada-government-fax-directory.csv`](./data/us-canada-government-fax-directory.csv) | CSV | Flat table of all 28 verified US & Canadian government forms, official fax lines, signature rules, cover-sheet rules, and `.gov` blank PDF links |
 | [`data/us-canada-government-fax-directory.json`](./data/us-canada-government-fax-directory.json) | JSON | Structured JSON including per-office route arrays (`label`, `fax_number`, `note`) and verification timestamps |
 | [`data/2027-online-fax-pricing-index.csv`](./data/2027-online-fax-pricing-index.csv) | CSV | Pay-per-fax rates for 1, 5, and 20-page packets across 9 non-subscription services |
 | [`data/2027-online-fax-auto-renewal-math.csv`](./data/2027-online-fax-auto-renewal-math.csv) | CSV | 12-month cost comparison of one-time passes vs. auto-renewing fax trials and monthly plans |
@@ -22,7 +22,7 @@ Maintained by [Brick It All LLC](https://ezyfax.com/about/) · Live directory: [
 
 ---
 
-## 1. Verified US & Canada Government Fax Directory (27 Forms)
+## 1. Verified US & Canada Government Fax Directory (28 Forms)
 
 *Last verified: December 31, 2026.*
 
@@ -46,6 +46,7 @@ Maintained by [Brick It All LLC](https://ezyfax.com/about/) · Live directory: [
 | [Form 8655](https://www.irs.gov/pub/irs-pdf/f8655.pdf) | Internal Revenue Service (IRS) | `855-214-7523 (Ogden RAF, max 25)` | Pen or Pub. 1474 e-signature | Optional | [Guide](https://ezyfax.com/fax/irs-form-8655/) |
 | [Form 14039 / 14039-B](https://www.irs.gov/pub/irs-pdf/f14039.pdf) | Internal Revenue Service (IRS) | `855-807-5720 (unless notice gives line)` | Signed (mail if e-file reject) | Required (Confidential) | [Guide](https://ezyfax.com/fax/irs-form-14039/) |
 | [Form 433-F (ACS)](https://www.irs.gov/pub/irs-pdf/f433f.pdf) | Internal Revenue Service (IRS) | `Printed on ACS notice (or 800-829-1040)` | Signed Sec. H (both if joint) | Optional (no SSN) | [Guide](https://ezyfax.com/fax/irs-form-433-f/) |
+| [Form W-9 (TIN Request)](https://www.irs.gov/pub/irs-pdf/fw9.pdf) | Internal Revenue Service (IRS — send to requester only) | `Requester / payer only (never IRS)` | Signed Part II (page 1 only) | Optional (no SSN/EIN) | [Guide](https://ezyfax.com/fax/irs-form-w-9/) |
 | Form 8832 | Internal Revenue Service (IRS) | `Mail only (KC or Ogden — no fax)` | Signed by owners or officer | N/A (certified mail) | [Guide](https://ezyfax.com/fax/irs-form-8832-notice/) |
 | [VA Form 21-526EZ](https://www.va.gov/find-forms/about-form-21-526ez/) | U.S. Department of Veterans Affairs (VA) | `844-531-7818 (US) · 248-524-4260 (Intl)` | Pen recommended | Optional (no SSN) | [Guide](https://ezyfax.com/fax/va-disability-claim/) |
 | [SF-180 (DD-214)](https://www.gsa.gov/reference/forms/request-pertaining-to-military-records) | National Personnel Records Center (NARA) | `314-801-9195 (Std) · 314-801-0764 (Urgent)` | Signed within 1 year | Optional | [Guide](https://ezyfax.com/fax/dd-214-sf-180-military-records/) |
@@ -89,12 +90,13 @@ Every price below was checked directly on each provider's published pricing page
 |---|---|---|---|---|
 | EzyFax single fax | $3.49 | Nothing renews | **$3.49** | 2026-12-30 |
 | EzyFax 48-hour pass | $6.99 (100p) | Ends after 48h | **$6.99** | 2026-12-30 |
-| EzyFax 14-day US fax # | $9.99 (receive only) | Closes after 14d | **$9.99** | 2026-12-31 |
+| EzyFax 14-day US fax # | $9.99 (100p, receive only) | Closes day 14 (opt-in $9.99/mo, 200p) | **$9.99** | 2026-12-31 |
 | EzyFax + 14d return # | $13.48 (fax + #) | Closes after 14d | **$13.48** | 2026-12-30 |
 | EzyFax Office Pack | $14.99 (150p) | Never expires | **$14.99** | 2026-12-30 |
 | WiseFax fax number | $4.25 (week 1) | $4.25/wk or $8/mo | **$96.00–$221.00** | 2026-12-30 |
 | Faxly | $1.99 (48h trial) | $39.99 / 4 weeks | **$521.86** | 2026-12-24 |
 | MyFax Home Office | $5.00 (month 1) | $12.00 / month | **$137.00** | 2026-12-24 |
+| GotFreeFax private # | $7.95 / mo ($79/yr, 200p) | $7.95/mo or $79/yr | **$79.00–$95.40** | 2026-12-31 |
 | Fax.Plus Basic | $83.99 / year | $83.99 / year | **$83.99** | 2026-12-24 |
 | Dropbox Fax Home Office | $9.99 / mo ($7.49 mo 1) | $9.99/mo or $99.99/yr | **$99.99–$119.88** | 2026-12-31 |
 | iFax Basic (send only) | $14.99 / mo ($12.49 yr) | $14.99/mo or $149.99/yr | **$149.99–$179.88** | 2026-12-31 |
@@ -137,17 +139,18 @@ Short 60fps screen walkthroughs for common high-stakes fax workflows on [`@ezyfa
 
 ## 4. Free No-Login Browser Fax Tools
 
-Seven free utilities at [ezyfax.com/tools/](https://ezyfax.com/tools/) (zero signup, zero watermarks, local browser file processing):
+Eight free utilities at [ezyfax.com/tools/](https://ezyfax.com/tools/) (zero signup, zero watermarks, local browser file processing):
 
 | Tool | URL | What It Does |
 |---|---|---|
 | **Free Fax Cover Sheet** | [ezyfax.com/tools/fax-cover-sheet/](https://ezyfax.com/tools/fax-cover-sheet/) | Fill in Standard, IRS, Medical, or Legal cover sheets and download a clean PDF or blank printable |
 | **2027 Fax Cost & Auto-Renewal Calculator** | [ezyfax.com/tools/fax-cost-calculator/](https://ezyfax.com/tools/fax-cost-calculator/) | Compare 12 US & Canada fax services by page count, faxes per year, and 1-year auto-renewal traps |
-| **IRS & Government Fax Number Lookup** | [ezyfax.com/tools/irs-fax-lookup/](https://ezyfax.com/tools/irs-fax-lookup/) | Interactive routing, state splits, wet-ink signature rules, and blank `.gov` forms for 27 filings |
+| **IRS & Government Fax Number Lookup** | [ezyfax.com/tools/irs-fax-lookup/](https://ezyfax.com/tools/irs-fax-lookup/) | Interactive routing, state splits, wet-ink signature rules, and blank `.gov` forms for 28 filings |
 | **US & Canada (+1) Fax Number Checker** | [ezyfax.com/tools/fax-number-checker/](https://ezyfax.com/tools/fax-number-checker/) | Validate any `+1` NANP fax number, flag blocked Caribbean/900 prefixes, and verify official agency lines |
 | **Fax B&W Legibility Checker** | [ezyfax.com/tools/fax-bw-preview/](https://ezyfax.com/tools/fax-bw-preview/) | Preview exact 1-bit adaptive threshold & dithering output strictly inside your browser and save a B&W PDF |
 | **Local Browser PDF Password Unlocker** | [ezyfax.com/tools/unlock-pdf/](https://ezyfax.com/tools/unlock-pdf/) | Remove known open passwords and print restrictions from bank or tax PDFs strictly in browser memory (zero upload) |
 | **Free Fax Letter Generator** | [ezyfax.com/tools/fax-letter-generator/](https://ezyfax.com/tools/fax-letter-generator/) | Write, sign, and download free HIPAA medical records (45 CFR 164.524), CFPB cancellation, or custom letter PDFs locally |
+| **Multi-PDF Fax Page Counter** | [ezyfax.com/tools/pdf-page-counter/](https://ezyfax.com/tools/pdf-page-counter/) | Count total pages across multiple PDFs and scans locally, detect skippable IRS instruction sheets, and estimate exact fax cost |
 
 ---
 
