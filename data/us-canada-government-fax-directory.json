@@ -1,10 +1,10 @@
 {
   "dataset": "US & Canada Official Government Fax Directory",
-  "version": "2026.12.30",
+  "version": "2026.12.31",
   "license": "CC0-1.0",
   "maintainer": "Brick It All LLC (https://ezyfax.com)",
   "source_directory": "https://ezyfax.com/irs-fax/",
-  "count": 25,
+  "count": 27,
   "entries": [
     {
       "slug": "irs-form-ss-4",
@@ -392,6 +392,18 @@
       "last_verified": "2026-12-30"
     },
     {
+      "slug": "irs-form-433-f",
+      "form": "Form 433-F (ACS)",
+      "agency": "Internal Revenue Service (IRS)",
+      "fax_lines": "Printed on ACS notice (or 800-829-1040)",
+      "routes": [],
+      "signature_rule": "Signed Sec. H (both if joint)",
+      "cover_sheet_rule": "Optional (no SSN)",
+      "official_blank_form_url": "https://www.irs.gov/pub/irs-pdf/f433f.pdf",
+      "guide_url": "https://ezyfax.com/fax/irs-form-433-f/",
+      "last_verified": "2026-12-31"
+    },
+    {
       "slug": "irs-form-8832-notice",
       "form": "Form 8832",
       "agency": "Internal Revenue Service (IRS)",
@@ -490,6 +502,18 @@
       "official_blank_form_url": "https://www.ssa.gov/forms/ssa-44.pdf",
       "guide_url": "https://ezyfax.com/fax/ssa-44-medicare-irmaa/",
       "last_verified": "2026-12-30"
+    },
+    {
+      "slug": "ssa-827-disability-fax",
+      "form": "Form SSA-827 (DDS)",
+      "agency": "Social Security Administration (SSA) / DDS",
+      "fax_lines": "Regional DDS line on barcode sheet",
+      "routes": [],
+      "signature_rule": "Signed & dated (valid 12 mo)",
+      "cover_sheet_rule": "Use DDS barcode sheet as Page 1",
+      "official_blank_form_url": "https://www.ssa.gov/forms/ssa-827.pdf",
+      "guide_url": "https://ezyfax.com/fax/ssa-827-disability-fax/",
+      "last_verified": "2026-12-31"
     },
     {
       "slug": "fmla-medical-leave-form",

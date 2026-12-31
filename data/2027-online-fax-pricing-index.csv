@@ -2,7 +2,7 @@ service,price_1_page,price_5_pages,price_20_pages,checked_date
 EzyFax,$3.49 flat,$3.49 flat,$3.49 flat,2026-12-30
 1Fax,"Free (1p, max 10/email)",$2.50,$10.00,2026-12-30
 FaxZero,Free (to 3p w/ ads),$3.29,$3.29 (to 25p),2026-12-24
-GotFreeFax,Free (to 3p),$1.75,$3.75,2026-12-24
+GotFreeFax,Free (to 3p),$1.75 (to 10p),$2.75 (to 20p),2026-12-31
 PerPageFax,$0.50,$2.50,$10.00,2026-12-24
 PayPerFax,$2.50 (to 2p + cover),$4.75,$16.00,2026-12-30
 WiseFax,$1.00 (1 token),$4.75 (5 tokens),$17.95 (20 tokens),2026-12-30

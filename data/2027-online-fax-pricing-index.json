@@ -1,6 +1,6 @@
 {
   "dataset": "2027 Online Fax Pricing & Auto-Renewal Index (US & Canada +1)",
-  "version": "2026.12.30",
+  "version": "2026.12.31",
   "license": "CC0-1.0",
   "maintainer": "Brick It All LLC (https://ezyfax.com)",
   "source_page": "https://ezyfax.com/fax/online-fax-pricing-index/",
@@ -29,9 +29,9 @@
     {
       "service": "GotFreeFax",
       "price_1_page": "Free (to 3p)",
-      "price_5_pages": "$1.75",
-      "price_20_pages": "$3.75",
-      "checked_date": "2026-12-24"
+      "price_5_pages": "$1.75 (to 10p)",
+      "price_20_pages": "$2.75 (to 20p)",
+      "checked_date": "2026-12-31"
     },
     {
       "service": "PerPageFax",
@@ -85,6 +85,13 @@
       "checked_date": "2026-12-30"
     },
     {
+      "service": "EzyFax 14-day US fax #",
+      "upfront": "$9.99 (receive only)",
+      "renews_at": "Closes after 14d",
+      "one_year_cost": "$9.99",
+      "checked_date": "2026-12-31"
+    },
+    {
       "service": "EzyFax + 14d return #",
       "upfront": "$13.48 (fax + #)",
       "renews_at": "Closes after 14d",
@@ -125,14 +132,35 @@
       "renews_at": "$83.99 / year",
       "one_year_cost": "$83.99",
       "checked_date": "2026-12-24"
+    },
+    {
+      "service": "Dropbox Fax Home Office",
+      "upfront": "$9.99 / mo ($7.49 mo 1)",
+      "renews_at": "$9.99/mo or $99.99/yr",
+      "one_year_cost": "$99.99–$119.88",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "service": "iFax Basic (send only)",
+      "upfront": "$14.99 / mo ($12.49 yr)",
+      "renews_at": "$14.99/mo or $149.99/yr",
+      "one_year_cost": "$149.99–$179.88",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "service": "iFax Plus (1 # + HIPAA)",
+      "upfront": "$29.99 / mo ($24.99 yr)",
+      "renews_at": "$29.99/mo or $299.99/yr",
+      "one_year_cost": "$299.99–$359.88",
+      "checked_date": "2026-12-31"
     }
   ],
   "policies_and_features": [
     {
       "service": "EzyFax",
       "busy_line_policy": "$0 (hold released)",
-      "return_fax_number": "14-day US # (+$9.99 once)",
-      "browser_pdf_tools": "Sign, redact, B&W, unlock PDF, SS-4"
+      "return_fax_number": "14-day US # ($9.99 standalone or +$9.99 w/ fax)",
+      "browser_pdf_tools": "Sign, redact, B&W, unlock PDF, SS-4 & letter writers"
     },
     {
       "service": "1Fax",
