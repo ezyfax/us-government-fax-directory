@@ -106,27 +106,6 @@
       "checked_date": "2026-12-30"
     },
     {
-      "service": "WiseFax fax number",
-      "upfront": "$4.25 (week 1)",
-      "renews_at": "$4.25/wk or $8/mo",
-      "one_year_cost": "$96.00–$221.00",
-      "checked_date": "2026-12-30"
-    },
-    {
-      "service": "Faxly",
-      "upfront": "$1.99 (48h trial)",
-      "renews_at": "$39.99 / 4 weeks",
-      "one_year_cost": "$521.86",
-      "checked_date": "2026-12-24"
-    },
-    {
-      "service": "MyFax Home Office",
-      "upfront": "$5.00 (month 1)",
-      "renews_at": "$12.00 / month",
-      "one_year_cost": "$137.00",
-      "checked_date": "2026-12-24"
-    },
-    {
       "service": "GotFreeFax private #",
       "upfront": "$7.95 / mo ($79/yr, 200p)",
       "renews_at": "$7.95/mo or $79/yr",
@@ -148,6 +127,27 @@
       "checked_date": "2026-12-31"
     },
     {
+      "service": "MetroFax Essential (550p)",
+      "upfront": "$11.95 / mo ($9.96 yr)",
+      "renews_at": "$11.95/mo or $119.50/yr",
+      "one_year_cost": "$119.50–$143.40",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "service": "SRFax Healthcare Lite (HIPAA)",
+      "upfront": "$12.60 / mo ($128.40/yr)",
+      "renews_at": "$12.60/mo or $128.40/yr",
+      "one_year_cost": "$128.40–$151.20",
+      "checked_date": "2026-12-31"
+    },
+    {
+      "service": "MyFax Home Office",
+      "upfront": "$5.00 (month 1)",
+      "renews_at": "$12.00 / month",
+      "one_year_cost": "$137.00",
+      "checked_date": "2026-12-30"
+    },
+    {
       "service": "iFax Basic (send only)",
       "upfront": "$14.99 / mo ($12.49 yr)",
       "renews_at": "$14.99/mo or $149.99/yr",
@@ -155,11 +155,32 @@
       "checked_date": "2026-12-31"
     },
     {
+      "service": "eFax Plus (170p/mo)",
+      "upfront": "$18.99 / mo ($15.83 yr)",
+      "renews_at": "$18.99 / month",
+      "one_year_cost": "$189.96–$227.88",
+      "checked_date": "2026-12-30"
+    },
+    {
       "service": "iFax Plus (1 # + HIPAA)",
       "upfront": "$29.99 / mo ($24.99 yr)",
       "renews_at": "$29.99/mo or $299.99/yr",
       "one_year_cost": "$299.99–$359.88",
       "checked_date": "2026-12-31"
+    },
+    {
+      "service": "WiseFax fax number",
+      "upfront": "$4.25 (week 1)",
+      "renews_at": "$4.25/wk or $8/mo",
+      "one_year_cost": "$96.00–$221.00",
+      "checked_date": "2026-12-30"
+    },
+    {
+      "service": "Faxly",
+      "upfront": "$1.99 (48h trial)",
+      "renews_at": "$39.99 / 4 weeks",
+      "one_year_cost": "$521.86",
+      "checked_date": "2026-12-24"
     }
   ],
   "policies_and_features": [
